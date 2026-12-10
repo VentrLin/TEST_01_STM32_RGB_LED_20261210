@@ -1,0 +1,10 @@
+{
+    "cmake.configureOnOpen": false,
+    "cmake.buildDirectory": "${workspaceFolder}/build/${buildType}",
+    "files.exclude": {
+        "**/build": true
+    },
+    "cortex-debug.gdbPath": "D:/ST/STM32CubeCLT_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gdb.exe",
+    "cortex-debug.variableUseNaturalFormat": true,
+    "editor.formatOnSave": false
+}

@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug STM32F103ZET6 (fire-DAP-High)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "pyocd",
+            "serverpath": "C:/Users/huawei/AppData/Roaming/Python/Python313/Scripts/pyocd.exe",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/Debug/RGB_LED_DEMO.elf",
+            "targetId": "stm32f103rc",
+            "interface": "swd",
+            "gdbPath": "D:/ST/STM32CubeCLT_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gdb.exe",
+            "svdFile": "D:/ST/STM32CubeCLT_1.23.0/STMicroelectronics_CMSIS_SVD/STM32F103.svd",
+            "runToEntryPoint": "main",
+            "preLaunchTask": "Build (Debug)",
+            "liveWatch": {
+                "enabled": true,
+                "samplesPerSecond": 4
+            },
+            "showDevDebugOutput": "none"
+        }
+    ]
+}
